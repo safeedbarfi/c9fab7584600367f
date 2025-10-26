@@ -1,0 +1,8 @@
+Video URL:
+https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/c9fab7584600367f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/c9fab7584600367f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/1tPTG0CQ/Toonworld4all-Pokemon-S15-E01-Enter-Elesa-electrifying-gym-leader-1080p-HEVC-10bit-JIO-WEB-DL-Multi.jpg
